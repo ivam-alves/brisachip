@@ -115,7 +115,7 @@ textarea { min-height: 150px; resize: vertical; font-size: .9rem; line-height: 1
 .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
 input[type=date] { min-width: 0; }
 .row .choice { flex: 1 1 200px; border: 2px solid var(--line); border-radius: 14px; padding: 12px; background: var(--bg); }
-#venc-fs .row .choice { flex: 1 1 28%; min-width: 96px; }
+#venc-fs .row .choice { flex: 1 1 20%; min-width: 80px; }
 .hint { font-size: .88rem; color: var(--muted); }
 .warn { background: var(--warn-bg); color: var(--warn-ink); border-radius: 14px; padding: 10px 14px; font-size: .92rem; }
 .err { color: #c0361a; font-weight: 600; min-height: 1.4em; }
@@ -427,12 +427,10 @@ footer { margin-top: 36px; color: var(--muted); font-size: .85rem; display: flex
         <legend>Vencimento da fatura</legend>
         <p class="hint">Escolha o melhor dia para pagar a fatura todo mês.</p>
         <div class="row" role="radiogroup" aria-label="Dia de vencimento">
-          <label class="choice" for="v05"><input type="radio" name="venc" id="v05" value="05"><span>Dia 05</span></label>
-          <label class="choice" for="v10"><input type="radio" name="venc" id="v10" value="10"><span>Dia 10</span></label>
-          <label class="choice" for="v15"><input type="radio" name="venc" id="v15" value="15"><span>Dia 15</span></label>
-          <label class="choice" for="v20"><input type="radio" name="venc" id="v20" value="20"><span>Dia 20</span></label>
-          <label class="choice" for="v25"><input type="radio" name="venc" id="v25" value="25"><span>Dia 25</span></label>
-          <label class="choice" for="v30"><input type="radio" name="venc" id="v30" value="30"><span>Dia 30</span></label>
+          <label class="choice" for="v04"><input type="radio" name="venc" id="v04" value="04"><span>Dia 04</span></label>
+          <label class="choice" for="v08"><input type="radio" name="venc" id="v08" value="08"><span>Dia 08</span></label>
+          <label class="choice" for="v12"><input type="radio" name="venc" id="v12" value="12"><span>Dia 12</span></label>
+          <label class="choice" for="v16"><input type="radio" name="venc" id="v16" value="16"><span>Dia 16</span></label>
         </div>
       </fieldset>
 
